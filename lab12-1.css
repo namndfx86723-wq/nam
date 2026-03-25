@@ -1,0 +1,30 @@
+.bg-img1 {
+  background-color: #000;
+  background-size: 100%;
+  background-image: url(./images/tien_phong_tayduky2_pqur.jpg);
+  object-fit: hidden;
+}
+.bg-img2 {
+  background-color: #000;
+  background-size: 100%;
+  background-image: url(./images/tam_quoc0.jpg);
+}
+.bg-img3 {
+  background-color: #000;
+  background-size: 100%;
+  background-image: url(./images/sohan.jpg);
+}
+.carousel-item {
+  height: 800px;
+  background-size: cover;
+  background-position: center;
+}
+
+.text {
+  color: aqua;
+  font-weight: bold;
+  text-shadow: 0px 4px 4px #000;
+}
+footer {
+  padding: 50px;
+}
